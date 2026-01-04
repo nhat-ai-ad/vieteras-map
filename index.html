@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bản đồ hành chính - VIETERAS</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<link rel="stylesheet" href="css/ui.css"/>
+
+</head>
+<body>
+
+<div id="map"></div>
+
+<!-- INFO PANEL -->
+<div id="info-panel" class="hidden">
+  <div id="info-title">
+    <h3 id="xa-name">—</h3>
+    <button id="btn-close">✕</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat-box">
+      <span>Dân số</span>
+      <strong id="xa-danso">—</strong>
+    </div>
+    <div class="stat-box">
+      <span>Diện tích (km²)</span>
+      <strong id="xa-dientich">—</strong>
+    </div>
+    <div class="stat-box">
+      <span>Mật độ</span>
+      <strong id="xa-matdo">—</strong>
+    </div>
+  </div>
+
+  <div class="info-item">
+    <label>Loại đơn vị</label>
+    <div id="xa-loai">—</div>
+  </div>
+
+  <div class="info-item">
+    <label>Trụ sở</label>
+    <div id="xa-truso">—</div>
+  </div>
+
+  <div class="info-item">
+    <label>Sáp nhập từ</label>
+    <div id="xa-sapnhap">—</div>
+  </div>
+
+  <div class="info-item">
+    <label>Thuộc tỉnh / thành</label>
+    <div id="xa-tinh">—</div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="js/map.js"></script>
+</body>
+<div id="legend">
+  <h4>Mật độ dân số</h4>
+
+  <div class="legend-item">
+    <span class="legend-color" style="background:#b91c1c"></span>
+    > 6.000 người/km²
+  </div>
+
+  <div class="legend-item">
+    <span class="legend-color" style="background:#ea580c"></span>
+    3.000 – 6.000
+  </div>
+
+  <div class="legend-item">
+    <span class="legend-color" style="background:#eab308"></span>
+    1.000 – 3.000
+  </div>
+
+  <div class="legend-item">
+    <span class="legend-color" style="background:#22c55e"></span>
+    500 – 1.000
+  </div>
+
+  <div class="legend-item">
+    <span class="legend-color" style="background:#60a5fa"></span>
+    < 500
+  </div>
+</div>
+</html>
