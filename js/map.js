@@ -39,7 +39,9 @@ document.addEventListener('DOMContentLoaded', () => {
         style: { color: '#1d4ed8', weight: 2, fillOpacity: 0.05 },
         onEachFeature: (f, layer) => {
 
-          const name = pick(f.properties, ['ten_tinh']);
+          const name = f.properties.ten_tinh
+  ?.replace(/^Tỉnh\s|^Thành phố\s/, '')
+  .toUpperCase();
           if (name) {
             layer.bindTooltip(name, {
               permanent: true,
